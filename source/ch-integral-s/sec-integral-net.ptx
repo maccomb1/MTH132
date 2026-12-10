@@ -44,12 +44,12 @@ Distinguish between <em>net change</em> (signed area) and <em>total accumulated 
 
 <ul>
   <li>
-    <p><xref ref="ssec-abs-definitions">Review section on absolute values</xref></p>
+    <p><xref ref="ssec-abs-definitions" text="custom">Review section on absolute values</xref></p>
   </li>
 
   <!-- 
   <li>
-    <p><xref ref="ssec-log-def">Review section on logarithmic functions</xref></p>
+    <p><xref ref="ssec-log-def" text="custom">Review section on logarithmic functions</xref></p>
   </li>
   -->
 </ul>
@@ -719,7 +719,7 @@ x \amp = 0
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-integral-net">
+      <xref ref="subsec-integral-net" text="custom">
         Additional Worked-Out Problems for Net Change Theorem and Indefinite Integrals
       </xref>
     </alert>

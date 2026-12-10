@@ -240,7 +240,7 @@ when working with problems that might otherwise seem inaccessible.
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-limit-ivt">
+      <xref ref="subsec-limit-ivt" text="custom">
         Additional Examples for Intermediate Value Theorem
       </xref>
     </alert>

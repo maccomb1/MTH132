@@ -12,7 +12,7 @@
   </p>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-log-def">
+  <subsection xml:id="ssec-log-def" text="title" >
     <title>Logarithms as Inverse Functions</title>
 
     <definition xml:id="def-logarithm">
@@ -56,7 +56,7 @@
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-natural-log">
+  <subsection xml:id="ssec-natural-log" text="title">
     <title>The Natural Logarithm</title>
 
     <definition xml:id="def-natural-log">
@@ -105,7 +105,7 @@
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-log-laws">
+  <subsection xml:id="ssec-log-laws" text="title">
     <title>Laws of Logarithms</title>
 
     <p>
@@ -152,7 +152,7 @@
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-solving-exp-log">
+  <subsection xml:id="ssec-solving-exp-log" text="title">
     <title>Solving Exponential Equations Using Logarithms</title>
 
     <p>
@@ -202,7 +202,7 @@
 
 
 <!-- ======================================================= -->
-<subsection xml:id="ssec-precalc-videos-log">
+<subsection xml:id="ssec-precalc-videos-log" text="title">
   <title>Supplemental Video Resources</title>
 
   <p>

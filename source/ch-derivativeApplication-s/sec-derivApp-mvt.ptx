@@ -586,7 +586,7 @@
       If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
       fully worked-out examples are available in:
       <alert>
-        <xref ref="subsec-derivApp-mvt">
+        <xref ref="subsec-derivApp-mvt" text="custom">
           Additional Examples for the Mean Value Theorem
         </xref>
       </alert>

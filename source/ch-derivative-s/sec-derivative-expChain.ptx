@@ -34,14 +34,14 @@
 
 <ul>
   <li>
-    <p><xref ref="ssec-composition">Review section on function composition</xref></p>
+    <p><xref ref="ssec-composition" text="custom">Review section on function composition</xref></p>
   </li>
   <li>
-    <p><xref ref="ssec-exp-def">Review section on exponential functions</xref></p>
+    <p><xref ref="ssec-exp-def" text="custom">Review section on exponential functions</xref></p>
   </li>
   <!-- 
   <li>
-    <p><xref ref="ssec-log-def">Review section on logarithmic functions</xref></p>
+    <p><xref ref="ssec-log-def" text="custom">Review section on logarithmic functions</xref></p>
   </li>
   -->
 </ul>
@@ -566,7 +566,7 @@ x &amp; f(x) &amp; f'(x) &amp; g(x) &amp; g'(x) \\
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-deriv-expChain">
+      <xref ref="subsec-deriv-expChain" text="custom">
         Additional Examples for Exponential Functions and the Chain Rule
       </xref>
     </alert>

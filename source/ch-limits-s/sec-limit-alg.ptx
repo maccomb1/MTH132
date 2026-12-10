@@ -126,7 +126,7 @@ Using the Difference, Constant Multiple, and Power Limit Laws:
     </remark>
 
     <p>
-      In <xref ref="sec-derivative-trig">Section</xref> and <xref ref="sec-derivative-expChain">Section</xref>, we will verify that trigonometric functions 
+      In <xref ref="sec-derivative-trig" text="title">Section</xref> and <xref ref="sec-derivative-expChain" text="title">Section</xref>, we will verify that trigonometric functions 
  like <m>\sin(x)</m> and <m>\tan(x)</m> are also continuous when defined, 
 and the same holds for functions like <m>2^x</m> and <m>\ln(x)</m>. 
 Thus, this principle works for pretty much all reasonable functions.
@@ -243,8 +243,8 @@ Keep in mind, however, that on quizzes and exams you may not have access to a ca
     <title>Limits by Cases</title>
 
     <p>
-      As we learned in <xref ref="sec-graphical-limits">Section</xref>, piecewise functions often require evaluating limits separately from the left and right. 
-      One key example of this is the absolute value function <m>|x|</m>, which by <xref ref="def-absolute-value">its definition</xref> is really a piecewise function. 
+      As we learned in <xref ref="sec-graphical-limits" text="title">Section</xref>, piecewise functions often require evaluating limits separately from the left and right. 
+      One key example of this is the absolute value function <m>|x|</m>, which by <xref ref="def-absolute-value" >its definition</xref> is really a piecewise function. 
       Therefore limits involving absolute values often require a case-by-case analysis.
     </p>
 
@@ -466,7 +466,7 @@ Graph illustrating the Squeeze Theorem near x=1. A wavy curve labeled y = x + 4(
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-limit-alg">
+      <xref ref="subsec-limit-alg" text="custom">
         Additional Examples for Limit Laws and Algebraic Techniques  
       </xref>
     </alert>

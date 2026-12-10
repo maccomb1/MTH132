@@ -483,7 +483,7 @@ into sums of Basic Antiderivatives.
     Even when we can find a formula, it may be more useful to understand the behavior of the function 
     by looking at its graph or by using numerical approximations.
   </p>
-  <p> Remember <xref ref="ssec-increasing-decreasing">we have been trained</xref> to be able to sketch the graph of a function given information about its derivative. 
+  <p> Remember <xref ref="ssec-increasing-decreasing" text="custom">we have been trained</xref> to be able to sketch the graph of a function given information about its derivative. 
     Now we can reverse this process and sketch the graph of an antiderivative given information about the original function.
   </p> 
 
@@ -581,7 +581,7 @@ then decreases and is concave up until x=5, then increases and is concave up unt
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-integral-antiderivatives">
+      <xref ref="subsec-integral-antiderivatives" text="custom">
         Additional Worked-Out Problems for Antiderivatives
       </xref>
     </alert>

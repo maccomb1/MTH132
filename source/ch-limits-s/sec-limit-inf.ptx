@@ -600,7 +600,7 @@ Graph of a function that increases without bound as x increases. The curve conti
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-limit-inf">
+      <xref ref="subsec-limit-inf" text="custom">
         Additional Examples for Limits at Infinity: Horizontal Asymptotes
       </xref>
     </alert>

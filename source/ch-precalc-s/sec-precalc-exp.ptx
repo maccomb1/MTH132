@@ -13,7 +13,7 @@
   </p>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-exp-def">
+  <subsection xml:id="ssec-exp-def" text="title">
     <title>Exponential Functions</title>
 
     <definition xml:id="def-exponential-function">
@@ -57,7 +57,7 @@
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-exp-laws">
+  <subsection xml:id="ssec-exp-laws" text="title">
     <title>Laws of Exponents</title>
 
     <p>
@@ -105,7 +105,7 @@
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-exp-equations">
+  <subsection xml:id="ssec-exp-equations" text="title">
     <title>Solving Exponential Equations</title>
 
     <p>
@@ -148,7 +148,7 @@
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-base-e">
+  <subsection xml:id="ssec-base-e" text="title">
     <title>The Natural Base <m>e</m></title>
 
     <p>
@@ -229,7 +229,7 @@
   </subsection>
 
 <!-- ======================================================= -->
-<subsection xml:id="ssec-precalc-videos-exp">
+<subsection xml:id="ssec-precalc-videos-exp" text="title">
   <title>Supplemental Video Resources</title>
 
   <p>

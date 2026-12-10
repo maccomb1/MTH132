@@ -397,7 +397,7 @@
 
 <p>
 If you need a quick reminder about even and odd functions, we discussed them earlier in the course in the
-<xref ref="ssec-symmetry">Curve Sketching Section</xref> of the text.
+<xref ref="ssec-symmetry" text="custom">Curve Sketching Section</xref> of the text.
 The following result provides a powerful tool for evaluating definite integrals of even and odd functions.
 </p>
 
@@ -508,7 +508,7 @@ the result for odd functions can make some otherwise difficult integrals much ea
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-integral-usub">
+      <xref ref="subsec-integral-usub"  text="custom">
         Additional Worked-Out Problems for Substitution Rule for Integration
       </xref>
     </alert>

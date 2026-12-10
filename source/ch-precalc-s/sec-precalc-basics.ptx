@@ -9,7 +9,7 @@
     This section reviews core skills that will be used repeatedly throughout the course.
   </p>
 
-  <subsection xml:id="ssec-whole-numbers-signs">
+  <subsection xml:id="ssec-whole-numbers-signs" text="title">
     <title>Signs</title>
 
 
@@ -52,7 +52,7 @@ a - b &amp; = &amp; a + (-b) \\
     
   </subsection>
 
-    <subsection xml:id="ssec-fractions">
+    <subsection xml:id="ssec-fractions"   text="title">
     <title>Fractions and Rational Expressions</title>
 
     <p>
@@ -93,7 +93,7 @@ Assume <m>a, b, c, d</m> are real numbers with <m>b \neq 0</m> and <m>d \neq 0</
     </example>
   </subsection>
 
-   <subsection xml:id="ssec-distributive">
+   <subsection xml:id="ssec-distributive" text="title">
     <title>Distributive Law and Common Errors</title>
 
     <p>
@@ -171,7 +171,7 @@ a(b + c) &amp; = &amp; ab + ac \\[0.6em]
 
   </subsection>
 
- <subsection xml:id="ssec-exponents">
+ <subsection xml:id="ssec-exponents" text="title">
     <title>Powers and Rational Exponents</title>
 
     <p>
@@ -232,7 +232,7 @@ a^0 &amp; = &amp; 1
 
 
   
-  <subsection xml:id="ssec-rationalizing">
+  <subsection xml:id="ssec-rationalizing" text="title">
     <title>Rationalizing the Denominator</title>
 
 

@@ -20,7 +20,7 @@
   </p>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-ineq-overview">
+  <subsection xml:id="ssec-ineq-overview" text="title">
     <title>The Test Point Method: Overview</title>
 
     <p>
@@ -48,7 +48,7 @@
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-ineq-examples">
+  <subsection xml:id="ssec-ineq-examples" text="title">
     <title>Several Examples</title>
     <p> Now let's see this modeled in several examples!</p>
     
@@ -392,7 +392,7 @@
   
 
 <!-- ======================================================= -->
-<subsection xml:id="ssec-precalc-videos-ineq">
+<subsection xml:id="ssec-precalc-videos-ineq" text="title">
   <title>Supplemental Video Resources</title>
 
   <p>

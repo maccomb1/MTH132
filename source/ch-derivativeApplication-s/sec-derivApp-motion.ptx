@@ -436,7 +436,7 @@
       <me>
 \displaystyle v(t) = t^2 - 4t = t(t-4).
       </me>
-      Using the <xref ref="ssec-ineq-overview">Test Point Method for Inequalities</xref>, we 
+      Using the <xref ref="ssec-ineq-overview" text="custom">Test Point Method for Inequalities</xref>, we 
       find that the velocity is zero at <m>t=0</m> and <m>t=4</m>.
       These points divide the number line into three intervals: <m>(-\infty,0)</m>, <m>(0,4)</m>, and <m>(4,\infty)</m>. Choosing test points from each interval, we find:
       <ul>
@@ -833,7 +833,7 @@ v(t) = s'(t) = 3\pi \cos(\pi t).
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-derivApp-motion">
+      <xref ref="subsec-derivApp-motion" text="custom">
         Additional Worked-Out Problems for Motion in Physics
       </xref>
     </alert>

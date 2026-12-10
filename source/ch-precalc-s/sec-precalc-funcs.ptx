@@ -9,7 +9,7 @@
   </p>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-function-review">
+  <subsection xml:id="ssec-function-review" text="title">
     <title>Functions and Notation</title>
 
     <p>
@@ -46,7 +46,7 @@ f(3) &amp; = &amp; 2(3) + 1 \\
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-composition">
+  <subsection xml:id="ssec-composition" text="title">
     <title>Function Composition</title>
 
     <p>
@@ -94,7 +94,7 @@ f(3) &amp; = &amp; 2(3) + 1 \\
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-inverses">
+  <subsection xml:id="ssec-inverses" text="title">
     <title>Inverse Functions</title>
 
     <p>
@@ -128,7 +128,7 @@ f^{-1}(f(x)) = x.
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-finding-inverses">
+  <subsection xml:id="ssec-finding-inverses" text="title">
     <title>Finding Inverses Algebraically</title>
 
     <p>
@@ -171,7 +171,7 @@ x &amp; = &amp; \dfrac{y - 1}{2}
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-special-inverses">
+  <subsection xml:id="ssec-special-inverses" text="title">
     <title>Important Examples of Inverse Functions</title>
 
     <p>
@@ -224,7 +224,7 @@ e^{\ln(x)} &amp; = &amp; x \quad (x &gt; 0) \\
 
 
 <!-- ======================================================= -->
-<subsection xml:id="ssec-precalc-videos-funcs">
+<subsection xml:id="ssec-precalc-videos-funcs" text="title">
   <title>Supplemental Video Resources</title>
 
   <p>

@@ -718,7 +718,7 @@ The right side and top side of the square are labeled 10 cm.
       If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
       fully worked-out examples are available in:
       <alert>
-        <xref ref="subsec-derivApp-opt">
+        <xref ref="subsec-derivApp-opt" text="custom">
           Additional Examples for Optimization Problems
         </xref>
       </alert>
@@ -967,7 +967,7 @@ The right side and top side of the square are labeled 10 cm.
 <p>
   For that reason, we strongly encourage you to complete your WeBWorK assignments
   and to practice with the additional fully worked-out examples available in
-  <xref ref="subsec-derivApp-opt">Additional Examples for Optimization</xref>.
+  <xref ref="subsec-derivApp-opt" text="custom">Additional Examples for Optimization</xref>.
   These provide opportunities to strengthen your technique and check your work against complete solutions.
 </p>
   </remark>

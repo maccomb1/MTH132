@@ -22,7 +22,7 @@
 
 <ul>
   <li>
-    <p><xref ref="ssec-ineq-overview">Review section on inequalities</xref></p>
+    <p><xref ref="ssec-ineq-overview" text="custom">Review section on inequalities</xref></p>
   </li>
 </ul>
 
@@ -500,8 +500,8 @@ Bottom right: a reflected cubic-shaped curve with an inflection point at x = 2 m
 
     <p>Let's illustrate these ideas with a more complicated example that combines all of the features we have discussed so far. </p> 
     <p>
-      This upcoming example will also utilize vertical asymptotes from <xref ref="ssec-locating-va">Locating Vertical Asymptotes</xref> 
-      as well as horizontal asymptotes from <xref ref="dominant-terms">Calculating Horizontal Asymptotes</xref> back in Chapter 1.
+      This upcoming example will also utilize vertical asymptotes from <xref ref="ssec-locating-va" text="custom">Locating Vertical Asymptotes</xref> 
+      as well as horizontal asymptotes from <xref ref="dominant-terms" text="custom">Calculating Horizontal Asymptotes</xref> back in Chapter 1.
     </p>
 
 
@@ -827,7 +827,7 @@ So <m>f</m> is concave up on <m>(-\infty,-1)</m> and concave down on <m>(-1,\inf
       If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
       fully worked-out examples are available in:
       <alert>
-        <xref ref="subsec-derivApp-curve1">
+        <xref ref="subsec-derivApp-curve1" text="custom">
           Additional Examples for Curve Sketching Part 1
         </xref>
       </alert>
@@ -1018,7 +1018,7 @@ with a dashed vertical line dropping from the point to the x-axis at 2.
     and can possibly appear on quizzes and exams. 
   </p><p> 
     <alert>Reminder:</alert> There are more fully worked-out examples available in
-    <xref ref="subsec-derivApp-curve1">Additional Examples for Curve Sketching Part 1</xref> 
+    <xref ref="subsec-derivApp-curve1" text="custom">Additional Examples for Curve Sketching Part 1</xref> 
     that you can use to practice with and to check your work against.
   </p>
 

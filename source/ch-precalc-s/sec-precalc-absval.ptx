@@ -16,7 +16,7 @@
 
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-abs-definitions">
+  <subsection xml:id="ssec-abs-definitions" text="title">
     <title>Definitions of Absolute Value</title>
 
 
@@ -51,7 +51,7 @@
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-abs-basic-equations">
+  <subsection xml:id="ssec-abs-basic-equations" text="title">
     <title>Solving Basic Absolute Value Equations</title>
 
     <p>
@@ -193,7 +193,7 @@ x^2 &amp; = &amp; -7
 
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-abs-no-solution">
+  <subsection xml:id="ssec-abs-no-solution" text="title">
     <title>When Absolute Value Equations Have No Solution</title>
 
     <p>
@@ -221,7 +221,7 @@ x^2 &amp; = &amp; -7
   <!-- ======================================================= -->
  
 <!-- ======================================================= -->
-<subsection xml:id="ssec-precalc-videos">
+<subsection xml:id="ssec-precalc-videos" text="title">
   <title>Supplemental Video Resources</title>
 
   <p>

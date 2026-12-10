@@ -558,7 +558,7 @@ portion on the left side of the y-axis is a rotationally symmetric image of the 
       If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
       fully worked-out examples are available in:
       <alert>
-        <xref ref="subsec-derivApp-curve2">
+        <xref ref="subsec-derivApp-curve2" text="custom">
           Additional Examples for Curve Sketching Part 2
         </xref>
       </alert>
@@ -780,7 +780,7 @@ portion on the left side of the y-axis is a rotationally symmetric image of the 
     and can possibly appear on quizzes and exams. 
   </p><p> 
     <alert>Reminder:</alert> There are more fully worked-out examples available in
-    <xref ref="subsec-derivApp-curve2">Additional Examples for Curve Sketching Part 2</xref> 
+    <xref ref="subsec-derivApp-curve2" text="custom">Additional Examples for Curve Sketching Part 2</xref> 
     that you can use to practice with and to check your work against.
   </p>
 

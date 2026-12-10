@@ -13,7 +13,7 @@
   </p>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-factor-gcf">
+  <subsection xml:id="ssec-factor-gcf" text="title">
     <title>Factoring Out a Greatest Common Factor</title>
 
     <p>
@@ -100,7 +100,7 @@ ab + ac &amp; = &amp; a(b + c)
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-factor-difference-squares">
+  <subsection xml:id="ssec-factor-difference-squares" text="title">
     <title>Difference of Squares</title>
 
     <p>
@@ -186,7 +186,7 @@ x + 3
   </subsection>
 
   <!-- ======================================================= -->
-  <subsection xml:id="ssec-factor-perfect-squares">
+  <subsection xml:id="ssec-factor-perfect-squares" text="title">
     <title>Perfect Square Trinomials</title>
 
     <p>
@@ -240,8 +240,8 @@ x^2 - 10x + 25 &amp; = &amp; (x - 5)^2
   </subsection>
 
   <!-- ======================================================= -->
-<subsection xml:id="ssec-factor-general-trinomials">
-  <title>Factoring General Trinomials Using the AC Method</title>
+  <subsection xml:id="ssec-factor-general-trinomials" text="title">
+    <title>Factoring General Trinomials Using the AC Method</title>
 
   <p>
     Not all trinomials factor easily by inspection.
@@ -377,7 +377,7 @@ x(x - 4) + 3(x - 4) \\[0.6em]
 </subsection>
 
 <!-- ======================================================= -->
-<subsection xml:id="ssec-precalc-videos-factor">
+<subsection xml:id="ssec-precalc-videos-factor" text="title">
   <title>Supplemental Video Resources</title>
 
   <p>

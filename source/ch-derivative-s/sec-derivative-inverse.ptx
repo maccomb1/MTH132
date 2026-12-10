@@ -23,13 +23,13 @@
 
 <ul>
   <li>
-    <p><xref ref="ssec-inverses">Review section on function inverses</xref></p>
+    <p><xref ref="ssec-inverses" text="custom">Review section on function inverses</xref></p>
   </li>
     <li>
-    <p><xref ref="ssec-log-def">Review section on logarithmic functions</xref></p>
+    <p><xref ref="ssec-log-def" text="custom">Review section on logarithmic functions</xref></p>
   </li>
   <li>
-    <p><xref ref="ssec-trig-triangle">Review section on trigonometric functions</xref></p>
+    <p><xref ref="ssec-trig-triangle" text="custom">Review section on trigonometric functions</xref></p>
   </li>
 </ul>
 </p>
@@ -462,7 +462,7 @@
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-deriv-inverse">
+      <xref ref="subsec-deriv-inverse" text="custom">
         Additional Examples for Inverse Functions and Their Derivatives
       </xref>
     </alert>

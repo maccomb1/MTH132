@@ -785,7 +785,7 @@ These topics are covered in more detail in MTH 320.
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-deriv-rules">
+      <xref ref="subsec-deriv-rules" text="custom">
         Additional Examples for Basic Differentiation Rules
       </xref>
     </alert>

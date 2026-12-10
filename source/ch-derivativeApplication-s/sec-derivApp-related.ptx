@@ -387,7 +387,7 @@
     If you find yourself stuck on a homework problem, or if you are studying before a quiz or exam, additional
     fully worked-out examples are available via: 
     <alert>
-      <xref ref="subsec-derivApp-relatedRates">
+      <xref ref="subsec-derivApp-relatedRates" text="custom">
         Additional Worked-Out Problems for Related Rates
       </xref>
     </alert>
