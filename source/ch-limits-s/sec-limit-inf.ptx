@@ -61,7 +61,7 @@
     <m>\displaystyle\lim_{x\to-\infty} f(x)=L</m>.
   </p>
 
-  <subsection xml:id="graphs-limits-infinity">
+  <subsection xml:id="graphs-limits-infinity" text="title">
     <title>Visualizing Limits at Infinity</title>
 
     <p>
@@ -112,7 +112,7 @@ Graph of a function that increases without bound as x increases. The curve conti
     </p>
   </subsection>
 
-  <subsection xml:id="power-functions-infinity">
+  <subsection xml:id="power-functions-infinity" text="title">
     <title>Basic Limits at Infinity</title>
 
     <p>
@@ -132,7 +132,7 @@ Graph of a function that increases without bound as x increases. The curve conti
     </p>
   </subsection>
 
-  <subsection xml:id="dominant-terms">
+  <subsection xml:id="dominant-terms" text="title">
     <title>Dominant Terms and Rational Functions</title>
 
     <p>
@@ -261,7 +261,7 @@ Graph of a function that increases without bound as x increases. The curve conti
 
   </subsection>
 
-  <subsection xml:id="squeeze-theorem-infinity">
+  <subsection xml:id="squeeze-theorem-infinity" text="title">
     <title>Squeeze Theorem at Infinity</title>
 
     <p>
@@ -311,7 +311,7 @@ Graph of a function that increases without bound as x increases. The curve conti
     </example>
   </subsection>
 
-  <subsection xml:id="application-limits-infinity">
+  <subsection xml:id="application-limits-infinity" text="title">
     <title>An Application of Limits at Infinity</title>
 
     <p>
@@ -415,7 +415,7 @@ Graph of a function that increases without bound as x increases. The curve conti
 
   </subsection>
 
-<subsection xml:id="non-algebraic-limits-infinity">
+<subsection xml:id="non-algebraic-limits-infinity" text="title">
   <title>Limits at Infinity Beyond Algebraic Functions</title>
 
   <p>
@@ -592,7 +592,7 @@ Graph of a function that increases without bound as x increases. The curve conti
 
 </subsection>
 
-  <subsection xml:id="additional-limit-inf">
+  <subsection xml:id="additional-limit-inf" text="title">
   <title>Additional Worked-Out Examples</title>
 
   <p>

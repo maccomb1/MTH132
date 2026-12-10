@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <section xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US" xml:id="sec-limit-ww">
   <title>Additional Worked-Out Problems</title>
-    <subsection xml:id="subsec-limit-gl">
+    <subsection xml:id="subsec-limit-gl" text="title">
       <title><xref ref="sec-graphical-limits"/> Limits from Graphs and Notation</title>
       
       <example xml:id="ex-limit-graph-02">
@@ -81,7 +81,7 @@
 
     </subsection>
 
-    <subsection xml:id="subsec-limit-alg">
+    <subsection xml:id="subsec-limit-alg"   text="title">
       <title><xref ref="sec-limit-laws"/> Limit Laws and Algebraic Techniques</title>
 
       <example xml:id="ex-limit-rational-a-zero-01">
@@ -265,7 +265,7 @@
     </subsection>
 
 
-    <subsection xml:id="subsec-limit-inf">
+    <subsection xml:id="subsec-limit-inf" text="title">
       <title><xref ref="sec-limit-inf"/> Limits at Infinity: Horizontal Asymptotes</title>
 
       
@@ -431,7 +431,7 @@
 
     </subsection>
 
-    <subsection xml:id="subsec-limit-cont">
+    <subsection xml:id="subsec-limit-cont" text="title">
       <title><xref ref="sec-limit-continuity"/> Continuity</title>
 
       
@@ -656,7 +656,7 @@
 
     </subsection>
 
-    <subsection xml:id="subsec-limit-ivt">
+    <subsection xml:id="subsec-limit-ivt" text="title">
       <title><xref ref="sec-limit-ivt"/> Intermediate Value Theorem</title>
 
       

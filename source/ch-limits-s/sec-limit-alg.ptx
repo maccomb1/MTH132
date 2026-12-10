@@ -12,7 +12,7 @@
     </ul>
   </objectives>
 
-  <subsection xml:id="ssec-limit-laws">
+  <subsection xml:id="ssec-limit-laws" text="title">
     <title>Operations on Limits</title>
 
     <p>
@@ -69,7 +69,7 @@ Using the Difference, Constant Multiple, and Power Limit Laws:
 
   </subsection>
 
-  <subsection xml:id="ssec-plugging-in">
+  <subsection xml:id="ssec-plugging-in" text="title">
     <title>Limits by Plugging In</title>
 
     <p>
@@ -134,7 +134,7 @@ Thus, this principle works for pretty much all reasonable functions.
 
   </subsection>
 
-  <subsection xml:id="ssec-canceling-zeros">
+  <subsection xml:id="ssec-canceling-zeros" text="title">
     <title>Limits by Canceling Zeros</title>
 
     <p>
@@ -239,7 +239,7 @@ Keep in mind, however, that on quizzes and exams you may not have access to a ca
     </example>
   </subsection>
 
-  <subsection xml:id="ssec-cases">
+  <subsection xml:id="ssec-cases" text="title">
     <title>Limits by Cases</title>
 
     <p>
@@ -277,7 +277,7 @@ Keep in mind, however, that on quizzes and exams you may not have access to a ca
     </example>
   </subsection>
 
-  <subsection xml:id="ssec-squeeze">
+  <subsection xml:id="ssec-squeeze" text="title">
     <title>Limits by Squeezing</title>
 
 
@@ -458,7 +458,7 @@ Graph illustrating the Squeeze Theorem near x=1. A wavy curve labeled y = x + 4(
 
     </subsection>
 
-<subsection xml:id="additional-worked-problems-link">
+<subsection xml:id="additional-worked-problems-link" text="title">
   <title>Additional Worked-Out Examples</title>
 
   <p>

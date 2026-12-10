@@ -698,10 +698,10 @@ x \amp = 0
 \int_{-2}^2 |e^x-1|\,dx
 \amp = \int_{-2}^0 -(e^x-1)\,dx + \int_0^2 (e^x-1)\,dx \\
 \amp = \int_{-2}^0 -e^x+1\,dx + \int_0^2 e^x-1\,dx \\
-\amp = \left(-e^x+x\right)\Big|_{-2}^0 + \left(e^x-x\right)\Big|_0^2 \\
-\amp = (0-0 -(-e^{-2}+(-2))) + (e^2-2 - (1-0)) \\
-\amp = e^{-2}+2 + e^2-3 \\
-\amp = e^{-2}+e^2-1.
+\amp = \left(-e^x+x\right)\Big|_{-2}^0 + \left(e^x-x\right)\Big|_0^2 \\ 
+\amp = (-1-0 -(-e^{-2}+(-2))) + (e^2-2 - (1-0)) \\ 
+\amp = e^{-2}+1 + e^2-3 \\
+\amp = e^{-2}+e^2-2.
 \end{aligned}
   </me>
 </solution>

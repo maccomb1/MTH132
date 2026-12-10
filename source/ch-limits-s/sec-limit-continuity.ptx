@@ -29,7 +29,7 @@
 
 
 
-  <subsection xml:id="ssec-defn-continuity">
+  <subsection xml:id="ssec-defn-continuity" text="title">
     <title>Definition and Overview</title>
     <p>
       One of the most basic features of a function is whether it is <term>continuous</term>. 
@@ -57,7 +57,7 @@
     </p>
   </subsection>
 
-  <subsection xml:id="ssec-types-discontinuities">
+  <subsection xml:id="ssec-types-discontinuities" text="title">
     <title>Removable Discontinuity</title>
     <definition>
       <statement>
@@ -134,7 +134,7 @@ Graph of a smooth increasing curve with a hole at x = a and a filled point direc
 
 </subsection>
 
-  <subsection xml:id="ssec-jump-discontinuity">
+  <subsection xml:id="ssec-jump-discontinuity" text="title">
     <title>Jump Discontinuity</title>
     <definition>
       <statement>
@@ -188,7 +188,7 @@ Graph of a function with a jump discontinuity at x = a. The curve approaching fr
 
   </subsection>
 
-  <subsection xml:id="ssec-infinite-discontinuity">
+  <subsection xml:id="ssec-infinite-discontinuity"  text="title">
     <title>Infinite Discontinuity</title>
     <definition>
       <statement>
@@ -234,7 +234,7 @@ Graph of a function with a vertical asymptote at x = a. The curve approaches neg
 </example>
 
       </subsection>
-  <subsection xml:id="ssec-essential-discontinuity">
+  <subsection xml:id="ssec-essential-discontinuity" text="title">
     <title>Essential Discontinuity</title>
     <definition>
       <statement>
@@ -303,7 +303,7 @@ Graph of a function that oscillates increasingly rapidly near x = a. As x approa
 
   </subsection>
 
-  <subsection xml:id="ssec-piecewise-continuity">
+  <subsection xml:id="ssec-piecewise-continuity" text="title">
     <title>Continuity of Piecewise Functions</title>
 <p>
   For a function defined by cases, whose graph consists of several continuous pieces, 
@@ -429,7 +429,7 @@ Graph of a function that oscillates increasingly rapidly near x = a. As x approa
     </example>
   </subsection>
 
-  <subsection xml:id="ssec-domain-continuity">
+  <subsection xml:id="ssec-domain-continuity" text="title">
     <title>Domain of Continuity</title>
     <p>
       Almost all functions defined by formulas are continuous, except at points where they are undefined. This follows from our methods for computing limits.
@@ -612,7 +612,7 @@ Coordinate graph of a function defined starting at x = -1 with a filled endpoint
 
   </subsection>
 
-  <subsection xml:id="additional-cont">
+  <subsection xml:id="additional-cont" text="title">
   <title>Additional Worked-Out Examples</title>
 
   <p>

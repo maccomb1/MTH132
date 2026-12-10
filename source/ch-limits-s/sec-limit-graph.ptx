@@ -14,7 +14,7 @@
 </objectives>
 
 
-  <subsection xml:id="ssec-defn-limits">
+  <subsection xml:id="ssec-defn-limits" text="title">
       <title>Definition of Limits</title>
 
 
@@ -103,7 +103,7 @@ Graph of a smooth increasing function labeled y = f(x). A point on the curve hig
 </subsection>
 
 
-<subsection xml:id="ssec-eval-limits">
+<subsection xml:id="ssec-eval-limits" text="title">
     <title>Evaluating Limits</title>
 
     <p> Let's make sure the definition makes sense. Here is a nice first problem to attempt.</p>
@@ -364,7 +364,7 @@ Again, <m>\displaystyle \lim_{x \to 3} g(x) \neq g(3) = 2</m>, and <m>g(x)</m> i
  </subsection>
 
 
-<subsection xml:id="ssec-one-sided-limits">
+<subsection xml:id="ssec-one-sided-limits" text="title">
     <title>One-sided Limits</title>
 
 <p>
@@ -524,7 +524,7 @@ For example, a graph might approach one value when moving in from the left, but 
     
 </subsection>
 
-<subsection xml:id="ssec-inf-limits">
+<subsection xml:id="ssec-inf-limits" text="title">
     <title>Infinite Limits</title>
 
 <p>
@@ -679,7 +679,7 @@ Graph showing a function approaching a vertical asymptote. As x approaches a spe
 
 </subsection>
 
-<subsection xml:id="ssec-locating-va">
+<subsection xml:id="ssec-locating-va" text="title">
   <title>Locating Vertical Asymptotes</title>
   
   <p>
@@ -787,7 +787,7 @@ Graph showing a function approaching a vertical asymptote. As x approaches a spe
 </subsection>
 
 
-  <subsection xml:id="additional-limit-graph">
+  <subsection xml:id="additional-limit-graph" text="title">
   <title>Additional Worked-Out Examples</title>
 
   <p>
